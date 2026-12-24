@@ -1,0 +1,239 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:34:20,876 [    INFO] Validating 207 files
+2026-12-24 14:34:29,740 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:29,789 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:30,317 [    INFO] [1/207] sub-SD211/sub-SD211_ses-puffBaseline_ecephys.nwb: OK
+2026-12-24 14:34:30,551 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:30,681 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:30,903 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:30,937 [    INFO] [2/207] sub-m11221-1119/sub-m11221-1119_ses-puff_behavior.nwb: OK
+2026-12-24 14:34:31,047 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:31,170 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:31,260 [    INFO] [3/207] sub-SD211/sub-SD211_ses-puffPreinfusion_ecephys.nwb: OK
+2026-12-24 14:34:31,275 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:34:31,440 [    INFO] [4/207] sub-SD211/sub-SD211_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:34:31,575 [    INFO] [5/207] sub-SD211/sub-SD211_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:34:31,615 [    INFO] [6/207] sub-SD211/sub-SD211_ses-puffControl_ecephys.nwb: OK
+2026-12-24 14:34:31,858 [    INFO] [7/207] sub-SD211/sub-SD211_ses-puffPostinfusionfast_ecephys.nwb: OK
+2026-12-24 14:34:31,948 [    INFO] [8/207] sub-SD211/sub-SD211_ses-puff_behavior.nwb: OK
+2026-12-24 14:34:33,301 [    INFO] [9/207] sub-H/sub-H_ses-sgramNMFFactors.nwb: OK
+2026-12-24 14:34:33,468 [    INFO] [10/207] sub-m11208-962/sub-m11208-962_ses-puff_behavior.nwb: OK
+2026-12-24 14:34:33,932 [    INFO] [11/207] sub-m11208-959/sub-m11208-959_ses-puff_behavior.nwb: 2 issues
+2026-12-24 14:34:34,255 [    INFO] [12/207] sub-H/sub-H_ses-sgramPerRegionPerTrial.nwb: OK
+2026-12-24 14:34:34,265 [    INFO] [13/207] sub-H/sub-H_ses-sgramPerYeoPerTrial.nwb: OK
+2026-12-24 14:34:34,306 [    INFO] [14/207] sub-h011/sub-h011_ses-P50_behavior.nwb: OK
+2026-12-24 14:34:34,351 [    INFO] [15/207] sub-H/sub-H_ses-sgramPerChannel.nwb: OK
+2026-12-24 14:34:35,263 [    INFO] [16/207] sub-H/sub-H_ses-sgramNMFLoadings.nwb: OK
+2026-12-24 14:34:35,299 [    INFO] [17/207] sub-H/sub-H_ses-ketChangePermutationClusterTest.nwb: OK
+2026-12-24 14:34:35,760 [    INFO] [18/207] sub-H/sub-H_ses-sgramPerChannelPerTrial.nwb: OK
+2026-12-24 14:34:36,193 [    INFO] [19/207] sub-SD185/sub-SD185_ses-puffBaseline_ecephys.nwb: OK
+2026-12-24 14:34:36,600 [    INFO] [20/207] sub-SD185/sub-SD185_ses-puffControl_ecephys.nwb: OK
+2026-12-24 14:34:36,728 [    INFO] [21/207] sub-SD185/sub-SD185_ses-puffPreinfusion_ecephys.nwb: OK
+2026-12-24 14:34:36,935 [    INFO] [22/207] sub-SD185/sub-SD185_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:34:37,100 [    INFO] [23/207] sub-SD185/sub-SD185_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:34:38,052 [    INFO] [24/207] sub-SD185/sub-SD185_ses-puff_behavior.nwb: OK
+2026-12-24 14:34:38,161 [    INFO] [25/207] sub-SD245/sub-SD245_ses-puff_behavior.nwb: OK
+2026-12-24 14:34:38,781 [    INFO] [26/207] sub-SD245/sub-SD245_ses-puffBaseline_ecephys.nwb: OK
+2026-12-24 14:34:38,815 [    INFO] [27/207] sub-SD245/sub-SD245_ses-puffPreinfusion_ecephys.nwb: OK
+2026-12-24 14:34:39,077 [    INFO] [28/207] sub-SD245/sub-SD245_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:34:39,238 [    INFO] [29/207] sub-SD245/sub-SD245_ses-puffControl_ecephys.nwb: OK
+2026-12-24 14:34:39,422 [    INFO] [30/207] sub-SD245/sub-SD245_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:34:40,030 [    INFO] [31/207] sub-h012/sub-h012_ses-P50_behavior.nwb: OK
+2026-12-24 14:34:40,048 [    INFO] [32/207] sub-mouse/sub-mouse_ses-1007_behavior.nwb: OK
+2026-12-24 14:34:40,158 [    INFO] [33/207] sub-mouse/sub-mouse_ses-420_behavior.nwb: OK
+2026-12-24 14:34:40,718 [    INFO] [34/207] sub-mouse/sub-mouse_ses-316_behavior.nwb: OK
+2026-12-24 14:34:40,947 [    INFO] [35/207] sub-mouse/sub-mouse_ses-290_behavior.nwb: OK
+2026-12-24 14:34:41,104 [    INFO] [36/207] sub-mouse/sub-mouse_ses-1009_behavior.nwb: OK
+2026-12-24 14:34:41,145 [    INFO] [37/207] sub-mouse/sub-mouse_ses-326_behavior.nwb: OK
+2026-12-24 14:34:41,562 [    INFO] [38/207] sub-mouse/sub-mouse_ses-436_behavior.nwb: OK
+2026-12-24 14:34:42,160 [    INFO] [39/207] sub-mouse/sub-mouse_ses-348_behavior.nwb: OK
+2026-12-24 14:34:42,269 [    INFO] [40/207] sub-mouse/sub-mouse_ses-340_behavior.nwb: OK
+2026-12-24 14:34:42,420 [    INFO] [41/207] sub-mouse/sub-mouse_ses-990_behavior.nwb: OK
+2026-12-24 14:34:42,684 [    INFO] [42/207] sub-mouse/sub-mouse_ses-986_behavior.nwb: OK
+2026-12-24 14:34:43,010 [    INFO] [43/207] sub-mouse/sub-mouse_ses-668_behavior.nwb: OK
+2026-12-24 14:34:43,138 [    INFO] [44/207] sub-mouse/sub-mouse_ses-1001_behavior.nwb: OK
+2026-12-24 14:34:43,364 [    INFO] [45/207] sub-mouse/sub-mouse_ses-362_behavior.nwb: OK
+2026-12-24 14:34:43,538 [    INFO] [46/207] sub-mouse/sub-mouse_ses-1033_behavior.nwb: OK
+2026-12-24 14:34:44,216 [    INFO] [47/207] sub-mouse/sub-mouse_ses-283_behavior.nwb: OK
+2026-12-24 14:34:44,407 [    INFO] [48/207] sub-mouse/sub-mouse_ses-284_behavior.nwb: OK
+2026-12-24 14:34:44,531 [    INFO] [49/207] sub-mouse/sub-mouse_ses-681_behavior.nwb: OK
+2026-12-24 14:34:44,698 [    INFO] [50/207] sub-mouse/sub-mouse_ses-708_behavior.nwb: OK
+2026-12-24 14:34:45,165 [    INFO] [51/207] sub-mouse/sub-mouse_ses-1026_behavior.nwb: OK
+2026-12-24 14:34:45,234 [    INFO] [52/207] sub-mouse/sub-mouse_ses-357_behavior.nwb: OK
+2026-12-24 14:34:45,438 [    INFO] [53/207] sub-mouse/sub-mouse_ses-276_behavior.nwb: OK
+2026-12-24 14:34:45,577 [    INFO] [54/207] sub-mouse/sub-mouse_ses-333_behavior.nwb: OK
+2026-12-24 14:34:46,259 [    INFO] [55/207] sub-mouse/sub-mouse_ses-412_behavior.nwb: OK
+2026-12-24 14:34:46,463 [    INFO] [56/207] sub-mouse/sub-mouse_ses-1014_behavior.nwb: OK
+2026-12-24 14:34:46,671 [    INFO] [57/207] sub-mouse/sub-mouse_ses-275_behavior.nwb: OK
+2026-12-24 14:34:46,691 [    INFO] [58/207] sub-mouse/sub-mouse_ses-365_behavior.nwb: OK
+2026-12-24 14:34:47,232 [    INFO] [59/207] sub-mouse/sub-mouse_ses-974_behavior.nwb: OK
+2026-12-24 14:34:47,414 [    INFO] [60/207] sub-mouse/sub-mouse_ses-1030_behavior.nwb: OK
+2026-12-24 14:34:47,445 [    INFO] [61/207] sub-mouse/sub-mouse_ses-1035_behavior.nwb: OK
+2026-12-24 14:34:47,713 [    INFO] [62/207] sub-mouse/sub-mouse_ses-358_behavior.nwb: OK
+2026-12-24 14:34:48,322 [    INFO] [63/207] sub-mouse/sub-mouse_ses-403_behavior.nwb: OK
+2026-12-24 14:34:48,414 [    INFO] [64/207] sub-mouse/sub-mouse_ses-1024_behavior.nwb: OK
+2026-12-24 14:34:48,809 [    INFO] [65/207] sub-mouse/sub-mouse_ses-1021_behavior.nwb: OK
+2026-12-24 14:34:48,911 [    INFO] [66/207] sub-mouse/sub-mouse_ses-678_behavior.nwb: OK
+2026-12-24 14:34:49,104 [    INFO] [67/207] sub-mouse/sub-mouse_ses-431_behavior.nwb: OK
+2026-12-24 14:34:49,332 [    INFO] [68/207] sub-mouse/sub-mouse_ses-673_behavior.nwb: OK
+2026-12-24 14:34:49,444 [    INFO] [69/207] sub-mouse/sub-mouse_ses-400_behavior.nwb: OK
+2026-12-24 14:34:49,747 [    INFO] [70/207] sub-mouse/sub-mouse_ses-289_behavior.nwb: OK
+2026-12-24 14:34:50,454 [    INFO] [71/207] sub-mouse/sub-mouse_ses-343_behavior.nwb: OK
+2026-12-24 14:34:50,459 [    INFO] [72/207] sub-mouse/sub-mouse_ses-688_behavior.nwb: OK
+2026-12-24 14:34:50,762 [    INFO] [73/207] sub-mouse/sub-mouse_ses-339_behavior.nwb: OK
+2026-12-24 14:34:50,918 [    INFO] [74/207] sub-mouse/sub-mouse_ses-1034_behavior.nwb: OK
+2026-12-24 14:34:51,130 [    INFO] [75/207] sub-mouse/sub-mouse_ses-356_behavior.nwb: OK
+2026-12-24 14:34:51,404 [    INFO] [76/207] sub-mouse/sub-mouse_ses-359_behavior.nwb: OK
+2026-12-24 14:34:51,407 [    INFO] [77/207] sub-mouse/sub-mouse_ses-685_behavior.nwb: OK
+2026-12-24 14:34:51,684 [    INFO] [78/207] sub-mouse/sub-mouse_ses-692_behavior.nwb: OK
+2026-12-24 14:34:52,469 [    INFO] [79/207] sub-mouse/sub-mouse_ses-1019_behavior.nwb: OK
+2026-12-24 14:34:52,619 [    INFO] [80/207] sub-mouse/sub-mouse_ses-1002_behavior.nwb: OK
+2026-12-24 14:34:52,630 [    INFO] [81/207] sub-mouse/sub-mouse_ses-368_behavior.nwb: OK
+2026-12-24 14:34:52,826 [    INFO] [82/207] sub-mouse/sub-mouse_ses-344_behavior.nwb: OK
+2026-12-24 14:34:53,193 [    INFO] [83/207] sub-mouse/sub-mouse_ses-1008_behavior.nwb: OK
+2026-12-24 14:34:53,329 [    INFO] [84/207] sub-mouse/sub-mouse_ses-677_behavior.nwb: OK
+2026-12-24 14:34:53,572 [    INFO] [85/207] sub-mouse/sub-mouse_ses-683_behavior.nwb: OK
+2026-12-24 14:34:53,596 [    INFO] [86/207] sub-mouse/sub-mouse_ses-338_behavior.nwb: OK
+2026-12-24 14:34:54,614 [    INFO] [87/207] sub-mouse/sub-mouse_ses-674_behavior.nwb: OK
+2026-12-24 14:34:54,704 [    INFO] [88/207] sub-mouse/sub-mouse_ses-434_behavior.nwb: OK
+2026-12-24 14:34:54,753 [    INFO] [89/207] sub-mouse/sub-mouse_ses-709_behavior.nwb: OK
+2026-12-24 14:34:54,970 [    INFO] [90/207] sub-mouse/sub-mouse_ses-1006_behavior.nwb: OK
+2026-12-24 14:34:55,011 [    INFO] [91/207] sub-mouse/sub-mouse_ses-1028_behavior.nwb: OK
+2026-12-24 14:34:55,262 [    INFO] [92/207] sub-mouse/sub-mouse_ses-1017_behavior.nwb: OK
+2026-12-24 14:34:55,649 [    INFO] [93/207] sub-mouse/sub-mouse_ses-435_behavior.nwb: OK
+2026-12-24 14:34:55,848 [    INFO] [94/207] sub-mouse/sub-mouse_ses-975_behavior.nwb: OK
+2026-12-24 14:34:56,697 [    INFO] [95/207] sub-mouse/sub-mouse_ses-1003_behavior.nwb: OK
+2026-12-24 14:34:56,730 [    INFO] [96/207] sub-mouse/sub-mouse_ses-689_behavior.nwb: OK
+2026-12-24 14:34:56,880 [    INFO] [97/207] sub-mouse/sub-mouse_ses-397_behavior.nwb: OK
+2026-12-24 14:34:57,362 [    INFO] [98/207] sub-mouse/sub-mouse_ses-1031_behavior.nwb: OK
+2026-12-24 14:34:57,491 [    INFO] [99/207] sub-mouse/sub-mouse_ses-669_behavior.nwb: OK
+2026-12-24 14:34:57,771 [    INFO] [100/207] sub-mouse/sub-mouse_ses-405_behavior.nwb: OK
+2026-12-24 14:34:58,264 [    INFO] [101/207] sub-mouse/sub-mouse_ses-287_behavior.nwb: OK
+2026-12-24 14:34:58,339 [    INFO] [102/207] sub-mouse/sub-mouse_ses-281_behavior.nwb: OK
+2026-12-24 14:34:58,964 [    INFO] [103/207] sub-mouse/sub-mouse_ses-1032_behavior.nwb: OK
+2026-12-24 14:34:59,211 [    INFO] [104/207] sub-mouse/sub-mouse_ses-404_behavior.nwb: OK
+2026-12-24 14:34:59,375 [    INFO] [105/207] sub-mouse/sub-mouse_ses-432_behavior.nwb: OK
+2026-12-24 14:34:59,495 [    INFO] [106/207] sub-mouse/sub-mouse_ses-1020_behavior.nwb: OK
+2026-12-24 14:34:59,792 [    INFO] [107/207] sub-mouse/sub-mouse_ses-675_behavior.nwb: OK
+2026-12-24 14:34:59,803 [    INFO] [108/207] sub-mouse/sub-mouse_ses-981_behavior.nwb: OK
+2026-12-24 14:35:00,454 [    INFO] [109/207] sub-mouse/sub-mouse_ses-671_behavior.nwb: OK
+2026-12-24 14:35:00,686 [    INFO] [110/207] sub-mouse/sub-mouse_ses-1011_behavior.nwb: OK
+2026-12-24 14:35:00,906 [    INFO] [111/207] sub-mouse/sub-mouse_ses-1005_behavior.nwb: OK
+2026-12-24 14:35:01,449 [    INFO] [112/207] sub-mouse/sub-mouse_ses-691_behavior.nwb: OK
+2026-12-24 14:35:01,511 [    INFO] [113/207] sub-mouse/sub-mouse_ses-342_behavior.nwb: OK
+2026-12-24 14:35:01,534 [    INFO] [114/207] sub-mouse/sub-mouse_ses-680_behavior.nwb: OK
+2026-12-24 14:35:01,755 [    INFO] [115/207] sub-mouse/sub-mouse_ses-413_behavior.nwb: OK
+2026-12-24 14:35:01,947 [    INFO] [116/207] sub-mouse/sub-mouse_ses-399_behavior.nwb: OK
+2026-12-24 14:35:02,670 [    INFO] [117/207] sub-mouse/sub-mouse_ses-347_behavior.nwb: OK
+2026-12-24 14:35:02,968 [    INFO] [118/207] sub-mouse/sub-mouse_ses-341_behavior.nwb: OK
+2026-12-24 14:35:03,017 [    INFO] [119/207] sub-mouse/sub-mouse_ses-682_behavior.nwb: OK
+2026-12-24 14:35:03,315 [    INFO] [120/207] sub-mouse/sub-mouse_ses-398_behavior.nwb: OK
+2026-12-24 14:35:03,358 [    INFO] [121/207] sub-mouse/sub-mouse_ses-1027_behavior.nwb: OK
+2026-12-24 14:35:03,550 [    INFO] [122/207] sub-mouse/sub-mouse_ses-325_behavior.nwb: OK
+2026-12-24 14:35:03,702 [    INFO] [123/207] sub-mouse/sub-mouse_ses-421_behavior.nwb: OK
+2026-12-24 14:35:04,045 [    INFO] [124/207] sub-mouse/sub-mouse_ses-988_behavior.nwb: OK
+2026-12-24 14:35:04,493 [    INFO] [125/207] sub-mouse/sub-mouse_ses-670_behavior.nwb: OK
+2026-12-24 14:35:04,888 [    INFO] [126/207] sub-mouse/sub-mouse_ses-701_behavior.nwb: OK
+2026-12-24 14:35:05,050 [    INFO] [127/207] sub-mouse/sub-mouse_ses-334_behavior.nwb: OK
+2026-12-24 14:35:05,310 [    INFO] [128/207] sub-mouse/sub-mouse_ses-360_behavior.nwb: OK
+2026-12-24 14:35:05,445 [    INFO] [129/207] sub-mouse/sub-mouse_ses-406_behavior.nwb: OK
+2026-12-24 14:35:05,470 [    INFO] [130/207] sub-mouse/sub-mouse_ses-1004_behavior.nwb: OK
+2026-12-24 14:35:05,786 [    INFO] [131/207] sub-mouse/sub-mouse_ses-1023_behavior.nwb: OK
+2026-12-24 14:35:05,851 [    INFO] [132/207] sub-mouse/sub-mouse_ses-355_behavior.nwb: OK
+2026-12-24 14:35:06,148 [    INFO] [133/207] sub-mouse/sub-mouse_ses-366_behavior.nwb: OK
+2026-12-24 14:35:06,942 [    INFO] [134/207] sub-mouse/sub-mouse_ses-426_behavior.nwb: OK
+2026-12-24 14:35:07,037 [    INFO] [135/207] sub-mouse/sub-mouse_ses-1022_behavior.nwb: OK
+2026-12-24 14:35:07,099 [    INFO] [136/207] sub-mouse/sub-mouse_ses-288_behavior.nwb: OK
+2026-12-24 14:35:07,237 [    INFO] [137/207] sub-mouse/sub-mouse_ses-679_behavior.nwb: OK
+2026-12-24 14:35:07,564 [    INFO] [138/207] sub-mouse/sub-mouse_ses-702_behavior.nwb: OK
+2026-12-24 14:35:07,739 [    INFO] [139/207] sub-mouse/sub-mouse_ses-973_behavior.nwb: OK
+2026-12-24 14:35:07,853 [    INFO] [140/207] sub-mouse/sub-mouse_ses-370_behavior.nwb: OK
+2026-12-24 14:35:08,095 [    INFO] [141/207] sub-mouse/sub-mouse_ses-286_behavior.nwb: OK
+2026-12-24 14:35:08,859 [    INFO] [142/207] sub-mouse/sub-mouse_ses-690_behavior.nwb: OK
+2026-12-24 14:35:09,238 [    INFO] [143/207] sub-mouse/sub-mouse_ses-972_behavior.nwb: OK
+2026-12-24 14:35:09,333 [    INFO] [144/207] sub-mouse/sub-mouse_ses-684_behavior.nwb: OK
+2026-12-24 14:35:09,396 [    INFO] [145/207] sub-mouse/sub-mouse_ses-686_behavior.nwb: OK
+2026-12-24 14:35:09,519 [    INFO] [146/207] sub-mouse/sub-mouse_ses-676_behavior.nwb: OK
+2026-12-24 14:35:09,592 [    INFO] [147/207] sub-mouse/sub-mouse_ses-282_behavior.nwb: OK
+2026-12-24 14:35:09,797 [    INFO] [148/207] sub-mouse/sub-mouse_ses-1016_behavior.nwb: OK
+2026-12-24 14:35:10,337 [    INFO] [149/207] sub-mouse/sub-mouse_ses-700_behavior.nwb: OK
+2026-12-24 14:35:10,823 [    INFO] [150/207] sub-mouse/sub-mouse_ses-291_behavior.nwb: OK
+2026-12-24 14:35:11,282 [    INFO] [151/207] sub-mouse/sub-mouse_ses-280_behavior.nwb: OK
+2026-12-24 14:35:11,315 [    INFO] [152/207] sub-mouse/sub-mouse_ses-277_behavior.nwb: OK
+2026-12-24 14:35:11,462 [    INFO] [153/207] sub-mouse/sub-mouse_ses-980_behavior.nwb: OK
+2026-12-24 14:35:11,593 [    INFO] [154/207] sub-mouse/sub-mouse_ses-361_behavior.nwb: OK
+2026-12-24 14:35:11,648 [    INFO] [155/207] sub-mouse/sub-mouse_ses-984_behavior.nwb: OK
+2026-12-24 14:35:11,718 [    INFO] [156/207] sub-mouse/sub-mouse_ses-430_behavior.nwb: OK
+2026-12-24 14:35:12,427 [    INFO] [157/207] sub-mouse/sub-mouse_ses-985_behavior.nwb: OK
+2026-12-24 14:35:12,749 [    INFO] [158/207] sub-mouse/sub-mouse_ses-1013_behavior.nwb: OK
+2026-12-24 14:35:13,271 [    INFO] [159/207] sub-mouse/sub-mouse_ses-1025_behavior.nwb: OK
+2026-12-24 14:35:13,414 [    INFO] [160/207] sub-mouse/sub-mouse_ses-401_behavior.nwb: OK
+2026-12-24 14:35:13,437 [    INFO] [161/207] sub-mouse/sub-mouse_ses-364_behavior.nwb: OK
+2026-12-24 14:35:13,596 [    INFO] [162/207] sub-mouse/sub-mouse_ses-687_behavior.nwb: OK
+2026-12-24 14:35:13,736 [    INFO] [163/207] sub-mouse/sub-mouse_ses-285_behavior.nwb: OK
+2026-12-24 14:35:13,835 [    INFO] [164/207] sub-mouse/sub-mouse_ses-672_behavior.nwb: OK
+2026-12-24 14:35:14,358 [    INFO] [165/207] sub-mouse/sub-mouse_ses-982_behavior.nwb: OK
+2026-12-24 14:35:14,736 [    INFO] [166/207] sub-mouse/sub-mouse_ses-1029_behavior.nwb: OK
+2026-12-24 14:35:15,302 [    INFO] [167/207] sub-mouse/sub-mouse_ses-989_behavior.nwb: OK
+2026-12-24 14:35:15,500 [    INFO] [168/207] sub-mouse/sub-mouse_ses-327_behavior.nwb: OK
+2026-12-24 14:35:15,635 [    INFO] [169/207] sub-mouse/sub-mouse_ses-363_behavior.nwb: OK
+2026-12-24 14:35:15,780 [    INFO] [170/207] sub-mouse/sub-mouse_ses-1012_behavior.nwb: OK
+2026-12-24 14:35:15,783 [    INFO] [171/207] sub-mouse/sub-mouse_ses-971_behavior.nwb: OK
+2026-12-24 14:35:15,899 [    INFO] [172/207] sub-mouse/sub-mouse_ses-411_behavior.nwb: OK
+2026-12-24 14:35:16,301 [    INFO] [173/207] sub-mouse/sub-mouse_ses-987_behavior.nwb: OK
+2026-12-24 14:35:17,760 [    INFO] [174/207] sub-SD207/sub-SD207_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:17,793 [    INFO] [175/207] sub-m11227-1132/sub-m11227-1132_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:18,103 [    INFO] [176/207] sub-SD170/sub-SD170_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:18,228 [    INFO] [177/207] sub-SD186/sub-SD186_ses-puffControl_ecephys.nwb: OK
+2026-12-24 14:35:18,269 [    INFO] [178/207] sub-SD186/sub-SD186_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:35:18,475 [    INFO] [179/207] sub-SD242/sub-SD242_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:18,521 [    INFO] [180/207] sub-m94-549/sub-m94-549_ses-puff_behavior.nwb: 2 issues
+2026-12-24 14:35:19,423 [    INFO] [181/207] sub-SD186/sub-SD186_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:19,825 [    INFO] [182/207] sub-SD186/sub-SD186_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:35:19,980 [    INFO] [183/207] sub-SD186/sub-SD186_ses-puffPreinfusion_ecephys.nwb: OK
+2026-12-24 14:35:20,843 [    INFO] [184/207] sub-SD178/sub-SD178_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:20,994 [    INFO] [185/207] sub-SD172/sub-SD172_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:35:21,153 [    INFO] [186/207] sub-SD172/sub-SD172_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:35:21,401 [    INFO] [187/207] sub-SD172/sub-SD172_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:21,590 [    INFO] [188/207] sub-m11210-960/sub-m11210-960_ses-puff_behavior.nwb: 2 issues
+2026-12-24 14:35:21,968 [    INFO] [189/207] sub-SD172/sub-SD172_ses-puffBaseline_ecephys.nwb: OK
+2026-12-24 14:35:22,509 [    INFO] [190/207] sub-SD168/sub-SD168_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:35:22,897 [    INFO] [191/207] sub-SD163/sub-SD163_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:23,629 [    INFO] [192/207] sub-SD168/sub-SD168_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:24,300 [    INFO] [193/207] sub-SD168/sub-SD168_ses-puffBaseline_ecephys.nwb: OK
+2026-12-24 14:35:24,342 [    INFO] [194/207] sub-SD215/sub-SD215_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:24,553 [    INFO] [195/207] sub-SD168/sub-SD168_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:35:25,161 [    INFO] [196/207] sub-h013/sub-h013_ses-P50_behavior.nwb: OK
+2026-12-24 14:35:25,292 [    INFO] [197/207] sub-h009/sub-h009_ses-P50_behavior.nwb: OK
+2026-12-24 14:35:25,396 [    INFO] [198/207] sub-m11219-1108/sub-m11219-1108_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:25,736 [    INFO] [199/207] sub-SD184/sub-SD184_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:26,934 [    INFO] [200/207] sub-m11223-1125/sub-m11223-1125_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:27,064 [    INFO] [201/207] sub-m304-876/sub-m304-876_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:27,309 [    INFO] [202/207] sub-SD181/sub-SD181_ses-puffPostinfusion_ecephys.nwb: OK
+2026-12-24 14:35:27,526 [    INFO] [203/207] sub-SD181/sub-SD181_ses-puffPreinfusion_ecephys.nwb: OK
+2026-12-24 14:35:27,690 [    INFO] [204/207] sub-m11225-1131/sub-m11225-1131_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:27,829 [    INFO] [205/207] sub-SD181/sub-SD181_ses-puffControl_ecephys.nwb: OK
+2026-12-24 14:35:27,853 [    INFO] [206/207] sub-SD181/sub-SD181_ses-puffInfusion_ecephys.nwb: OK
+2026-12-24 14:35:28,420 [    INFO] [207/207] sub-SD181/sub-SD181_ses-puff_behavior.nwb: OK
+2026-12-24 14:35:29,895 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 213
+By severity:
+  WARNING: 6
+  INFO: 207
+By validator:
+  dandi: 207
+  nwbinspector: 6
+By standard:
+  DANDI-LAYOUT: 207
+  N/A: 6
+2026-12-24 14:35:29,896 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.34.18Z-3843.log
+2026-12-24 14:35:30,558 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.35.30Z-49408.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
